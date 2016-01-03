@@ -10,6 +10,6 @@ provides a service discovery, that enables external entities to access
 the components without knowing about the archtecture and layout of the
 underlying system.
 
-What is PowerTLA?
+[What is PowerTLA?]
 
-PowerTLA Use Cases
+[PowerTLA Use Cases]

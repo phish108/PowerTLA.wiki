@@ -10,4 +10,4 @@
 
 [Glahn & Gruber (2015) Lessons learnt from using the Mobler App.](http://www.slideshare.net/phish108/lessons-learnt-from-using-the-mobler-app)
 
-[Glahn (2014) New Patterns for ADL Architectures and Learning Designs.](http://www.slideshare.net/phish108/new-patterns-for-adl-architectures-and-learning-design)
+[Glahn (2014) New Patterns for ADL Architectures and Learning Designs.](http://www.slideshare.net/phish108/new-patterns-for-adl-architectures-and-learning-designs)

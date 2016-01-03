@@ -40,7 +40,7 @@ completed the brainstorming their results remain available to them.
 The data within the LRS can be used for orchestrating other LMS
 activities and provide input to the grading process.
 
-### Use Case 3: Personalised content access through federated services ### 
+### Use Case 3: Personalized content access through federated services
 
 This use case links services used by a user within a identity domain
 of several institutions (such as Shibboleth). Client apps may request
